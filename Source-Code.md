@@ -62,5 +62,5 @@ host> scp -r deploy/moitessier_*_armhf.deb pi@10.10.10.1:/home/pi/Desktop
 pi> sudo dpkg -i ~/Desktop/moitessier_*_armhf.deb
 ```
 
-After package installation, you'll find all the relevant files in /home/pi/moitessier.
+After package installation, you'll find all the relevant files in _/home/pi/moitessier_.
 Be aware that the system will reboot automatically after installation. 
