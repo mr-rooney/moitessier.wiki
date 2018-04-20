@@ -1,9 +1,9 @@
 Moitessier HAT - a short Introduction
 =====================================
 
-The Moitesser HAT is named after the famous sailor [Bernard Moitessier](https://en.wikipedia.org/wiki/Bernard_Moitessier).
+The __Moitesser HAT__ is named after the famous sailor [Bernard Moitessier](https://en.wikipedia.org/wiki/Bernard_Moitessier).
 It is a single-board navigation solution for the Raspberry Pi and provides the following features:
-* High-sensitivity dual AIS receiver (159.000 MHz to 162.025 MHz, -114dBm)
+* High-sensitivity [dual AIS receiver](http://www.allaboutais.com/index.php/en/) (159.000 MHz to 162.025 MHz, -114dBm)
 * High-performance GNSS receiver (embedded patch antenna and external antenna support)
 * Sensors (depending on assembly option):
   * Temperature
@@ -18,10 +18,8 @@ It is a single-board navigation solution for the Raspberry Pi and provides the f
 * UART signals of Raspberry Pi available on header
 * Supports ID EEPROM and automatic driver loading
 
-The Moitessier HAT is fully compatible with [OpenPlotter](http://sailoog.com/openplotter), but might be used with any navigation 
-software that can use TTY as input source.
+The Moitessier HAT is fully compatible with [OpenPlotter](http://sailoog.com/openplotter), but might be used with any navigation software that can use TTY devices as input source.
 
-The communication with the HAT is established via the device files /dev/moitessier.spi or /dev/moitessier.tty, depending 
-on whether you want to use TTY or SPI compatible access.
+The communication with the HAT is established via the device files _/dev/moitessier.spi_ or _/dev/moitessier.tty_, depending on whether you want to use TTY or SPI compatible access.
 To configure the HAT (e.g. receiver frequency, GNSS enable/disable etc.) or read device information you have to use 
-/dev/moitessier.ctrl.
+_/dev/moitessier.ctrl_.
