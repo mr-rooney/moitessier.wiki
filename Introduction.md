@@ -23,3 +23,5 @@ The Moitessier HAT is fully compatible with [OpenPlotter](http://sailoog.com/ope
 The communication with the HAT is established via the device files _/dev/moitessier.spi_ or _/dev/moitessier.tty_, depending on whether you want to use TTY or SPI compatible access.
 To configure the HAT (e.g. receiver frequency, GNSS enable/disable etc.) or read device information you have to use 
 _/dev/moitessier.ctrl_.
+
+<p align="center"><img src="http://download.notfallrettung.at/__SHARE__/Moitessier_HAT.png" width="800"></p>
