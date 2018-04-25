@@ -18,6 +18,8 @@ It is a single-board navigation solution for the Raspberry Pi and provides the f
 * UART signals of Raspberry Pi available on header
 * Supports ID EEPROM and automatic driver loading
 
+<img src="http://download.notfallrettung.at/__SHARE__/Moitessier_Logo.png" width="300">
+
 The Moitessier HAT is fully compatible with [OpenPlotter](http://sailoog.com/openplotter), but might be used with any navigation software that can use TTY devices as input source.
 
 The communication with the HAT is established via the device files _/dev/moitessier.spi_ or _/dev/moitessier.tty_, depending on whether you want to use TTY or SPI compatible access.
